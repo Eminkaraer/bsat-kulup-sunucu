@@ -1,0 +1,12 @@
+LISTEN 0      511           0.0.0.0:8063      0.0.0.0:*    users:(("nginx",pid=2539,fd=5),("nginx",pid=2538,fd=5),("nginx",pid=2537,fd=5),("nginx",pid=2535,fd=5),("nginx",pid=2534,fd=5),("nginx",pid=2533,fd=5),("nginx",pid=2532,fd=5),("nginx",pid=2531,fd=5),("nginx",pid=2530,fd=5),("nginx",pid=2529,fd=5),("nginx",pid=2528,fd=5),("nginx",pid=2527,fd=5),("nginx",pid=2526,fd=5),("nginx",pid=2525,fd=5),("nginx",pid=2523,fd=5),("nginx",pid=2522,fd=5),("nginx",pid=2521,fd=5),("nginx",pid=2520,fd=5),("nginx",pid=2519,fd=5),("nginx",pid=2518,fd=5),("nginx",pid=2517,fd=5),("nginx",pid=2516,fd=5),("nginx",pid=2515,fd=5),("nginx",pid=2514,fd=5),("nginx",pid=2513,fd=5))
+LISTEN 0      511              [::]:8063         [::]:*    users:(("nginx",pid=2539,fd=6),("nginx",pid=2538,fd=6),("nginx",pid=2537,fd=6),("nginx",pid=2535,fd=6),("nginx",pid=2534,fd=6),("nginx",pid=2533,fd=6),("nginx",pid=2532,fd=6),("nginx",pid=2531,fd=6),("nginx",pid=2530,fd=6),("nginx",pid=2529,fd=6),("nginx",pid=2528,fd=6),("nginx",pid=2527,fd=6),("nginx",pid=2526,fd=6),("nginx",pid=2525,fd=6),("nginx",pid=2523,fd=6),("nginx",pid=2522,fd=6),("nginx",pid=2521,fd=6),("nginx",pid=2520,fd=6),("nginx",pid=2519,fd=6),("nginx",pid=2518,fd=6),("nginx",pid=2517,fd=6),("nginx",pid=2516,fd=6),("nginx",pid=2515,fd=6),("nginx",pid=2514,fd=6),("nginx",pid=2513,fd=6))
+HTTP/1.1 200 OK
+Server: nginx/1.28.3 (Ubuntu)
+Date: Wed, 16 Dec 2026 16:14:53 GMT
+Content-Type: text/html
+Content-Length: 440
+Last-Modified: Wed, 16 Dec 2026 16:10:01 GMT
+Connection: keep-alive
+ETag: "6b22b7d9-1b8"
+Accept-Ranges: bytes
+
