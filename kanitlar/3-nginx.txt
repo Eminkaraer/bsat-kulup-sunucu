@@ -1,0 +1,42 @@
+● nginx.service - A high performance web server and a reverse proxy server
+     Loaded: loaded (/usr/lib/systemd/system/nginx.service; enabled; preset: enabled)
+     Active: active (running) since Wed 2026-12-16 18:20:49 +03; 4min 28s ago
+ Invocation: be64169c17ff4209967d0f6214032ba2
+       Docs: man:nginx(8)
+    Process: 2090 ExecStartPre=/usr/sbin/nginx -t -q -g daemon on; master_process on; (code=exited, status=0/SUCCESS)
+    Process: 2091 ExecStart=/usr/sbin/nginx -g daemon on; master_process on; (code=exited, status=0/SUCCESS)
+   Main PID: 2093 (nginx)
+      Tasks: 25 (limit: 19000)
+     Memory: 22.3M (peak: 22.3M)
+        CPU: 37ms
+     CGroup: /system.slice/nginx.service
+             ├─2093 "nginx: master process /usr/sbin/nginx -g daemon on; master_process on;"
+             ├─2094 "nginx: worker process"
+             ├─2095 "nginx: worker process"
+             ├─2096 "nginx: worker process"
+             ├─2097 "nginx: worker process"
+             ├─2098 "nginx: worker process"
+             ├─2099 "nginx: worker process"
+             ├─2100 "nginx: worker process"
+             ├─2101 "nginx: worker process"
+             ├─2102 "nginx: worker process"
+             ├─2103 "nginx: worker process"
+             ├─2104 "nginx: worker process"
+             ├─2105 "nginx: worker process"
+             ├─2106 "nginx: worker process"
+             ├─2107 "nginx: worker process"
+             ├─2108 "nginx: worker process"
+             ├─2110 "nginx: worker process"
+             ├─2111 "nginx: worker process"
+             ├─2112 "nginx: worker process"
+             ├─2113 "nginx: worker process"
+             ├─2114 "nginx: worker process"
+             ├─2115 "nginx: worker process"
+             ├─2116 "nginx: worker process"
+             ├─2117 "nginx: worker process"
+             └─2118 "nginx: worker process"
+
+Dec 16 18:20:49 DESKTOP-BGAPCKK systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...
+Dec 16 18:20:49 DESKTOP-BGAPCKK systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.
+LISTEN 0      511           0.0.0.0:8063      0.0.0.0:*    users:(("nginx",pid=2118,fd=5),("nginx",pid=2117,fd=5),("nginx",pid=2116,fd=5),("nginx",pid=2115,fd=5),("nginx",pid=2114,fd=5),("nginx",pid=2113,fd=5),("nginx",pid=2112,fd=5),("nginx",pid=2111,fd=5),("nginx",pid=2110,fd=5),("nginx",pid=2108,fd=5),("nginx",pid=2107,fd=5),("nginx",pid=2106,fd=5),("nginx",pid=2105,fd=5),("nginx",pid=2104,fd=5),("nginx",pid=2103,fd=5),("nginx",pid=2102,fd=5),("nginx",pid=2101,fd=5),("nginx",pid=2100,fd=5),("nginx",pid=2099,fd=5),("nginx",pid=2098,fd=5),("nginx",pid=2097,fd=5),("nginx",pid=2096,fd=5),("nginx",pid=2095,fd=5),("nginx",pid=2094,fd=5),("nginx",pid=2093,fd=5))
+LISTEN 0      511              [::]:8063         [::]:*    users:(("nginx",pid=2118,fd=6),("nginx",pid=2117,fd=6),("nginx",pid=2116,fd=6),("nginx",pid=2115,fd=6),("nginx",pid=2114,fd=6),("nginx",pid=2113,fd=6),("nginx",pid=2112,fd=6),("nginx",pid=2111,fd=6),("nginx",pid=2110,fd=6),("nginx",pid=2108,fd=6),("nginx",pid=2107,fd=6),("nginx",pid=2106,fd=6),("nginx",pid=2105,fd=6),("nginx",pid=2104,fd=6),("nginx",pid=2103,fd=6),("nginx",pid=2102,fd=6),("nginx",pid=2101,fd=6),("nginx",pid=2100,fd=6),("nginx",pid=2099,fd=6),("nginx",pid=2098,fd=6),("nginx",pid=2097,fd=6),("nginx",pid=2096,fd=6),("nginx",pid=2095,fd=6),("nginx",pid=2094,fd=6),("nginx",pid=2093,fd=6))
